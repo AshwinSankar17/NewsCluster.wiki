@@ -34,18 +34,20 @@ Agglomerative Clustering:
 
 Birch Clustering:
 
-![Birch Clustering](https://github.com/1hef001/NewsCluster/tree/master/data/Birch.PNG)
+![Birch Clustering](https://github.com/1hef001/NewsCluster/blob/master/data/Birch.PNG)
 
 DBSCAN:
 
-![DBSCAN](https://github.com/1hef001/NewsCluster/tree/master/data/DBSCAN.PNG)
+![DBSCAN](https://github.com/1hef001/NewsCluster/blob/master/data/DBSCAN.PNG)
 
 KMeans:
 
-![KMeans](https://github.com/1hef001/NewsCluster/tree/master/data/KMeans.PNG)
+![KMeans](https://github.com/1hef001/NewsCluster/blob/master/data/KMeans.PNG)
 
 MiniBatchKMeans:
-![MiniBatchKMeans](https://github.com/1hef001/NewsCluster/tree/master/data/MiniKm.PNG)
+
+![MiniBatchKMeans](https://github.com/1hef001/NewsCluster/blob/master/data/MiniKm.PNG)
 
 Spectral Clustering:
-![Spectral Clustering](https://github.com/1hef001/NewsCluster/tree/master/data/Spec.PNG)
+
+![Spectral Clustering](https://github.com/1hef001/NewsCluster/blob/master/data/Spec.PNG)
