@@ -23,7 +23,7 @@
     The module does not make use of RSS feeds for its sources.
 
 -   ###### Sample Output
-```
+
 Affinity Propogation:
 
 ![Affinity Propogation](https://github.com/1hef001/NewsCluster/blob/master/data/Aff.PNG)
@@ -49,4 +49,3 @@ MiniBatchKMeans:
 
 Spectral Clustering:
 ![Spectral Clustering](https://github.com/1hef001/NewsCluster/tree/master/data/Spec.PNG)
-```
