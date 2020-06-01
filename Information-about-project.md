@@ -24,26 +24,26 @@
 
 Affinity Propogation:
 
-![Affinity Propogation](./data/Aff.PNG)
+![Affinity Propogation](https://github.com/1hef001/NewsCluster/blob/master/data/Aff.PNG)
 
 Agglomerative Clustering:
 
-![Agglomerative Clustering](./data/Agg.PNG)
+![Agglomerative Clustering](https://github.com/1hef001/NewsCluster/blob/master/data/Agg.PNG)
 
 Birch Clustering:
 
-![Birch Clustering](./data/Birch.PNG)
+![Birch Clustering](https://github.com/1hef001/NewsCluster/tree/master/data/Birch.PNG)
 
 DBSCAN:
 
-![DBSCAN](./data/DBSCAN.PNG)
+![DBSCAN](https://github.com/1hef001/NewsCluster/tree/master/data/DBSCAN.PNG)
 
 KMeans:
 
-![KMeans](./data/KMeans.PNG)
+![KMeans](https://github.com/1hef001/NewsCluster/tree/master/data/KMeans.PNG)
 
 MiniBatchKMeans:
-![MiniBatchKMeans](./data/MiniKm.PNG)
+![MiniBatchKMeans](https://github.com/1hef001/NewsCluster/tree/master/data/MiniKm.PNG)
 
 Spectral Clustering:
-![Spectral Clustering](./data/Spec.PNG)
+![Spectral Clustering](https://github.com/1hef001/NewsCluster/tree/master/data/Spec.PNG)
