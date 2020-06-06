@@ -6,3 +6,6 @@
 
 # Database dependency	
 ### [Databse Module](https://github.com/1hef001/NewsCluster/wiki/Database-module)	
+
+# Clustering Results
+### [Results](https://github.com/1hef001/NewsCluster/wiki/Clustering-Results)
