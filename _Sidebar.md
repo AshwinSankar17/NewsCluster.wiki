@@ -9,3 +9,6 @@
 
 # Clustering Results
 ### [Results](https://github.com/1hef001/NewsCluster/wiki/Clustering-Results)
+
+# Contributors and Sources
+### [Contributors and Sources](https://github.com/1hef001/NewsCluster/wiki/Contributors-and-Sources)
