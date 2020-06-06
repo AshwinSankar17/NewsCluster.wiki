@@ -17,7 +17,6 @@ Affinity Propogation shows one of the worst clusters with 59 clusters.
 Moving on to DBSCAN
 
 
-
 - **DBSCAN:**
 
 
