@@ -1,3 +1,8 @@
+# Welcome to News Cluster Wiki
+
+This project provides visualization for the different clustering algorithms for newspaper headlines. It finds the top terms per cluster and also displays it, which is helpful for research purposes.
+
+
 Notes on the usage of the functions :
 
 - The program is best utilised in Jupyter Notebook or Google Colabs.
