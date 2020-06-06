@@ -1,8 +1,8 @@
 # Scraper
-### [Scraper module](Scraper module)	 
+### [Scraper module](https://github.com/1hef001/NewsCluster/wiki/Scraper-module)	 
 
 # Dataframe and CSV	
-### [Dataframes and CSV](DF and CSV functions)
+### [Dataframes and CSV](https://github.com/1hef001/NewsCluster/wiki/DF-and-CSV-functions)
 
 # Database dependency	
-### [Databse Module](To Database Module)	
+### [Databse Module](https://github.com/1hef001/NewsCluster/wiki/Database-module)	
